@@ -27,7 +27,10 @@
 [OWASP ZAP Zed Attack Proxy - tool](https://owasp.org/www-project-zap/)
 https://andrewedstrom.com/hacksplaining
 
+[NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 
+[Awesome Hacking Resources](https://github.com/Hack-with-Github/Awesome-Hacking)
 
+[Cybersecurity and Infrastructure Security Agency (CISA)](https://www.cisa.gov/cybersecurity)
 
 https://exploit-exercises.com/
